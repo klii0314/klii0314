@@ -5,8 +5,9 @@
 I am currently a student at the School of Computer Science and Technology,
 University of Science and Technology of China (USTC).
 
-My research interests focus on optimizing the training and inference
-of deep learning models.
+My research interests lie in machine learning systems (MLSys),
+with a particular focus on efficient training and inference
+of large language models (LLMs).
 
 ## Contact
 
@@ -17,9 +18,11 @@ of deep learning models.
 
 ## Research Interests
 
-- Training Optimization
-- Inference Optimization
-- Efficient Deep Learning
+- Machine Learning Systems (MLSys)
+- Efficient LLM Training
+- LLM Inference Optimization
+- Distributed Training and Inference
+- LLM Serving Systems
 <!--
 **klii0314/klii0314** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
